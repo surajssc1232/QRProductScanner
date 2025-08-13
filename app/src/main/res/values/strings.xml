@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">QR Product Scanner</string>
+    <string name="scanner">Scanner</string>
+    <string name="history">History</string>
+    <string name="scan_qr_code">Scan QR Code</string>
+    <string name="manual_entry">Manual Entry</string>
+    <string name="product_details">Product Details</string>
+    <string name="clear_history">Clear History</string>
+    <string name="no_history">No scan history available</string>
+    <string name="scan_cancelled">Scan cancelled</string>
+    <string name="phone_number_required">Phone number is required</string>
+    <string name="both_fields_required">Both fields are required</string>
+    <string name="permissions_required">Permissions Required</string>
+    <string name="location_permission_message">Location permission is required to verify QR codes. Please grant it in app settings.</string>
+    <string name="settings">Settings</string>
+    <string name="cancel">Cancel</string>
+    <string name="verify">Verify</string>
+    <string name="unknown_product">Unknown Product</string>
+    <string name="no_description">No description available</string>
+    <string name="unknown_brand">Unknown</string>
+    <string name="unknown_category">Unknown</string>
+    <string name="price_not_available">Not available</string>
+    <string name="availability_unknown">Unknown</string>
+    <string name="verified">Verified ✓</string>
+    <string name="not_verified">Not Verified ✗</string>
+</resources>

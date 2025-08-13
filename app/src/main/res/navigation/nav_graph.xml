@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/navigation_scanner">
+
+    <fragment
+        android:id="@+id/navigation_scanner"
+        android:name="com.example.qrproductscanner.ui.scanner.ScannerFragment"
+        android:label="Scanner"
+        tools:layout="@layout/fragment_scanner">
+        
+        <action
+            android:id="@+id/action_scanner_to_product_details"
+            app:destination="@id/productDetailsFragment" />
+            
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_history"
+        android:name="com.example.qrproductscanner.ui.history.HistoryFragment"
+        android:label="History"
+        tools:layout="@layout/fragment_history" />
+
+    <fragment
+        android:id="@+id/productDetailsFragment"
+        android:name="com.example.qrproductscanner.ui.product.ProductDetailsFragment"
+        android:label="Product Details"
+        tools:layout="@layout/fragment_product_details">
+        
+        <argument
+            android:name="productData"
+            app:argType="com.example.qrproductscanner.data.model.ProductData" />
+            
+    </fragment>
+
+</navigation>

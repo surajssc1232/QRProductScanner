@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "com.example.qrproductscanner.app-mergeReleaseResources-59:/layout/fragment_scanner.xml",
+        "source": "com.example.qrproductscanner.app-main-61:/layout/fragment_scanner.xml"
+    },
+    {
+        "merged": "com.example.qrproductscanner.app-mergeReleaseResources-59:/layout/fragment_product_details.xml",
+        "source": "com.example.qrproductscanner.app-main-61:/layout/fragment_product_details.xml"
+    },
+    {
+        "merged": "com.example.qrproductscanner.app-mergeReleaseResources-59:/layout/activity_main.xml",
+        "source": "com.example.qrproductscanner.app-main-61:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.qrproductscanner.app-mergeReleaseResources-59:/layout/fragment_history.xml",
+        "source": "com.example.qrproductscanner.app-main-61:/layout/fragment_history.xml"
+    },
+    {
+        "merged": "com.example.qrproductscanner.app-mergeReleaseResources-59:/layout/dialog_manual_entry.xml",
+        "source": "com.example.qrproductscanner.app-main-61:/layout/dialog_manual_entry.xml"
+    },
+    {
+        "merged": "com.example.qrproductscanner.app-mergeReleaseResources-59:/layout/item_history.xml",
+        "source": "com.example.qrproductscanner.app-main-61:/layout/item_history.xml"
+    }
+]
